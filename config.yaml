@@ -1,0 +1,56 @@
+experiment:
+  name: CSA_Net_formal_confirmatory_v1
+  status: frozen_confirmatory
+  seed: 731947
+  outer_folds: 5
+  inner_folds: 3
+  tuning_candidates: 12
+  primary_metric: auc_pr
+  threshold_metric: f1_from_inner_oof
+  calibration: platt_from_inner_oof
+  ece_bins: 10
+  device: cuda
+  max_epochs: 30
+  patience: 5
+  batch_size: 1024
+  batch_size_by_model:
+    tabnet: 2048
+    ft_transformer: 512
+    mlp: 2048
+    mlp_smote: 2048
+    mlp_focal: 2048
+    mlp_gate: 2048
+    revised_csa_net: 2048
+  deterministic: true
+
+data:
+  polish_preprocessing: train_fold_median_all_original_missing_indicators_standard
+  taiwan_preprocessing: train_fold_constant_removal_median_standard
+  polish_splitter: StratifiedGroupKFold_exact_duplicate_rows
+  taiwan_splitter: StratifiedKFold
+
+models:
+  - logistic_regression
+  - random_forest
+  - xgboost
+  - lightgbm
+  - tabnet
+  - ft_transformer
+  - mlp
+  - mlp_smote
+  - mlp_focal
+  - mlp_gate
+  - revised_csa_net
+
+scope:
+  main_datasets: [1year, 2year, 3year, 4year, 5year, taiwan]
+  ablation_datasets: [3year, taiwan]
+  robustness_datasets: [3year, taiwan]
+  explainability_datasets: [3year, taiwan]
+
+frozen_claims:
+  primary_endpoint: AUC-PR
+  gate_is_feature_attribution: false
+  taiwan_role: independent_cross_market_replication
+  temporal_oos_claim: prohibited_dataset_does_not_support_it
+  architecture_changes_after_outer_results: prohibited

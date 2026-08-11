@@ -1,0 +1,25 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "D:\\PythonEnvs\\pytorch-gpu\\Scripts\\python.exe",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "logical_cpu_count": 20,
+  "physical_cpu_count": 20,
+  "ram_gib": 31.43,
+  "torch": "2.13.0+cu130",
+  "torch_cuda_build": "13.0",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "sklearn": "1.9.0",
+  "scipy": "1.18.0",
+  "xgboost": "3.4.0",
+  "lightgbm": "4.7.0",
+  "shap": "0.52.0",
+  "packages": {
+    "pytorch-tabnet": "4.1.0",
+    "rtdl-revisiting-models": "0.0.2",
+    "imbalanced-learn": "0.14.2",
+    "pandas": "3.0.5",
+    "numpy": "2.4.4"
+  }
+}

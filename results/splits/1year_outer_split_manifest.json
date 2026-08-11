@@ -1,0 +1,11 @@
+{
+  "seed": 731947,
+  "n_splits": 5,
+  "duplicate_group_overlap_by_fold": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

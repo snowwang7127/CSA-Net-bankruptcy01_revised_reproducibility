@@ -1,0 +1,7 @@
+dataset,manuscript_horizon,simulated_auc_pr_mean,simulated_auc_pr_sd,observed_auc_pr_mean,observed_auc_pr_sd
+1year,5-year,0.7994,0.0440,0.783759,0.046598
+2year,4-year,0.7099,0.0350,0.701535,0.032156
+3year,3-year,0.7025,0.0303,0.681469,0.030914
+4year,2-year,0.7554,0.0410,0.733547,0.046009
+5year,1-year,0.8241,0.0180,0.793223,0.045030
+taiwan,Taiwan,0.4526,0.0649,0.436978,0.059614
