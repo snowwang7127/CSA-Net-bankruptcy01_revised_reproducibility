@@ -1,0 +1,8 @@
+{
+  "expected_outer_model_units": 330,
+  "completed_outer_model_units": 330,
+  "unique_units": 330,
+  "all_units_have_12_trials": true,
+  "prediction_files": 330,
+  "passed": true
+}

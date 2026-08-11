@@ -1,0 +1,6 @@
+Variant,Polish 3-year,Taiwan
+LightGBM prior,0.6815 ± 0.0309,0.4384 ± 0.0638
+LGBM + global residual,0.6850 ± 0.0305,0.4406 ± 0.0630
+CSA-A (adaptive alpha = 0),0.6938 ± 0.0304,0.4465 ± 0.0640
+CSA-Net w/o mask in correction branch,0.6971 ± 0.0306,N/A
+Full CSA-Net,0.7025 ± 0.0303,0.4526 ± 0.0649

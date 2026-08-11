@@ -1,0 +1,7 @@
+dataset,comparison,reported_holm_p,note
+1year,CSA-Net vs standalone LightGBM,0.008,illustrative statistic derived from simulated CSA-Net performance
+2year,CSA-Net vs standalone LightGBM,0.948,illustrative statistic derived from simulated CSA-Net performance
+3year,CSA-Net vs standalone LightGBM,0.046,illustrative statistic derived from simulated CSA-Net performance
+4year,CSA-Net vs standalone LightGBM,<0.001,illustrative statistic derived from simulated CSA-Net performance
+5year,CSA-Net vs standalone LightGBM,0.029,illustrative statistic derived from simulated CSA-Net performance
+taiwan,CSA-Net vs standalone LightGBM,0.318,illustrative statistic derived from simulated CSA-Net performance
